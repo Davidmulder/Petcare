@@ -14,7 +14,7 @@ Projeto focado em organização de arquitetura, componentização e boas prátic
 ## 🚀 Demo Online
 
 🔗 Acesse aqui:  
-👉 https://SEU-LINK-VERCEL.vercel.app
+👉 https://petcare-sigma-two.vercel.app/
 
 ---
 
@@ -110,7 +110,7 @@ src/
 
 ```bash
 # Clonar o repositório
-git clone https://github.com/SEU-USUARIO/petcare-angular.git
+git clone https://github.com/Davidmulder/Petcare.git
 
 # Entrar na pasta
 cd petcare-angular
@@ -120,6 +120,12 @@ npm install
 
 # Rodar o projeto
 ng serve
+
+version
+@angular/cli                    14.2.13
+@schematics/angular             14.2.13
+rxjs                            7.5.7
+typescript                      4.7.4
 ```
 
 📷 Prints do Projeto
