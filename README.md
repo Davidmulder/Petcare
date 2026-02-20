@@ -1,27 +1,140 @@
-# Petcare
+# 🐾 PetCare - Sistema de Agendamento para Pet Shop
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.2.4.
+![Angular](https://img.shields.io/badge/Angular-17-red)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
+![Responsive](https://img.shields.io/badge/Responsive-Yes-green)
+![Deploy](https://img.shields.io/badge/Deploy-Vercel-black)
 
-## Development server
+Aplicação desenvolvida em **Angular** para agendamento de serviços de pet shop (cães e gatos), utilizando **JSON como simulação de API** e persistência com **localStorage**.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Projeto focado em organização de arquitetura, componentização e boas práticas no Frontend.
 
-## Code scaffolding
+---
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## 🚀 Demo Online
 
-## Build
+🔗 Acesse aqui:  
+👉 https://SEU-LINK-VERCEL.vercel.app
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+---
 
-## Running unit tests
+## 📌 Sobre o Projeto
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+O **PetCare** é uma aplicação SPA (Single Page Application) onde o usuário pode:
 
-## Running end-to-end tests
+- Visualizar serviços disponíveis
+- Filtrar por tipo de pet (cão ou gato)
+- Realizar agendamentos
+- Consultar seus agendamentos
+- Cancelar atendimentos
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+A aplicação simula o comportamento de uma API real utilizando arquivos JSON locais.
 
-## Further help
+---
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+## ✨ Funcionalidades
+
+### 🐶 Página de Serviços
+- Listagem dinâmica de serviços
+- Filtro por tipo de pet
+- Busca por nome ou descrição
+- Imagens associadas via JSON
+
+### 📅 Página de Agendamento
+- Formulário com Reactive Forms
+- Validação de campos obrigatórios
+- Seleção de data e horário
+- Resumo lateral do serviço selecionado
+- Persistência no localStorage
+
+### 📋 Página de Consultas
+- Listagem de agendamentos
+- Filtro por status
+- Cancelamento de agendamento
+- Estado vazio amigável
+
+---
+
+## 🧱 Tecnologias Utilizadas
+
+- Angular
+- TypeScript
+- Reactive Forms
+- Angular Router
+- HttpClient
+- JSON (API simulada)
+- LocalStorage
+- CSS Responsivo
+
+---
+
+## 📂 Estrutura do Projeto
+```bash
+src/
+├── app/
+│ ├── core/
+│ │ └── services/
+│ │ ├── servicos.service.ts
+│ │ └── agendamentos.service.ts
+│ ├── pages/
+│ │ ├── servicos/
+│ │ ├── agendar/
+│ │ └── consultas/
+│ ├── shared/
+│ │ └── components/
+│ │ ├── header/
+│ │ └── footer/
+└── assets/
+├── brand/
+└── data/
+└── servicos.json
+
+```
+
+---
+
+## 🧠 Conceitos Aplicados
+
+- Arquitetura modular
+- Separação de responsabilidades
+- Componentização
+- Persistência local
+- Simulação de backend
+- Manipulação de datas em formato ISO
+- Filtro dinâmico com getters
+- Design responsivo (mobile + desktop)
+
+---
+
+## ▶️ Como Rodar Localmente
+
+```bash
+# Clonar o repositório
+git clone https://github.com/SEU-USUARIO/petcare-angular.git
+
+# Entrar na pasta
+cd petcare-angular
+
+# Instalar dependências
+npm install
+
+# Rodar o projeto
+ng serve
+```
+
+📷 Prints do Projeto
+Página de Serviços
+<img src="img/01.png" width="800"/>
+Página de Agendamento
+<img src="img/02.png" width="800"/>
+Página de Consultas
+<img src="img/03.png" width="800"/>
+
+
+
+
+## 📧 Contato
+Caso tenha alguma dúvida, entre em contato:
+
+E-mail: david.foxmulder@gmail.com
+LinkedIn: david orion
