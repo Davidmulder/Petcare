@@ -1,0 +1,27 @@
+<div class="container">
+  <h2>Serviços para Pets</h2>
+
+  <div class="filtros">
+    <select [(ngModel)]="filtroPet">
+      <option value="todos">Todos</option>
+      <option value="cao">Cão</option>
+      <option value="gato">Gato</option>
+    </select>
+
+    <input [(ngModel)]="busca" placeholder="Buscar serviço..." />
+  </div>
+
+  <div class="grid">
+    <div class="card" *ngFor="let s of servicosFiltrados">
+      <img class="card-img" [src]="s.imagem" [alt]="s.nome" loading="lazy" />
+      <h3>{{ s.nome }}</h3>
+      <p>{{ s.descricao }}</p>
+      <div class="meta">
+        <span>R$ {{ s.preco }},00</span>
+        <span>{{ s.duracaoMin }} min</span>
+      </div>
+
+      <a routerLink="/agendar" class="btn">Agendar</a>
+    </div>
+  </div>
+</div>

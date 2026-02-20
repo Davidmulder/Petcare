@@ -1,0 +1,63 @@
+<div class="container">
+  <div class="top">
+    <div>
+      <h2>Minhas consultas</h2>
+      <p class="sub">Aqui você acompanha seus agendamentos e pode cancelar quando precisar.</p>
+    </div>
+
+    <div class="filtro">
+      <label>Status</label>
+      <select [(ngModel)]="filtro">
+        <option value="todos">Todos</option>
+        <option value="agendado">Agendados</option>
+        <option value="concluido">Concluídos</option>
+        <option value="cancelado">Cancelados</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Estado vazio -->
+  <div class="empty" *ngIf="filtrados.length === 0">
+    <div class="emoji">🐾</div>
+    <h3>Nenhum agendamento por aqui</h3>
+    <p>Volte em Serviços e faça seu primeiro agendamento.</p>
+    <a routerLink="/servicos" class="btn">Ver serviços</a>
+  </div>
+
+  <!-- Lista -->
+  <div class="grid" *ngIf="filtrados.length > 0">
+    <div class="card" *ngFor="let a of filtrados">
+      <div class="card-top">
+        <div>
+          <strong class="titulo">{{ a.servicoNome }}</strong>
+          <div class="linha">
+            <span class="chip">{{ a.tipoPet === 'cao' ? 'Cão' : 'Gato' }}</span>
+            <span class="chip">Pet: {{ a.petNome }}</span>
+          </div>
+        </div>
+
+        <span class="status" [class.s1]="a.status==='agendado'"
+                           [class.s2]="a.status==='concluido'"
+                           [class.s3]="a.status==='cancelado'">
+          {{ a.status }}
+        </span>
+      </div>
+
+      <div class="infos">
+        <div><span class="k">Data/Hora:</span> {{ dataHoraLocal(a.dataHora) }}</div>
+        <div><span class="k">Tutor:</span> {{ a.tutorNome }}</div>
+        <div><span class="k">Telefone:</span> {{ a.telefone }}</div>
+      </div>
+
+      <p class="obs" *ngIf="a.observacoes">Obs: {{ a.observacoes }}</p>
+
+      <div class="acoes">
+        <button class="btn-cancelar"
+                *ngIf="a.status === 'agendado'"
+                (click)="cancelar(a.id)">
+          Cancelar
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

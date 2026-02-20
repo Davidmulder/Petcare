@@ -1,1 +1,18 @@
-/* You can add global styles to this file, and also import other style files */
+/* css global*/
+:root{
+  --brand-cream: #F2EDE4;   /* fundo clarinho */
+  --brand-orange: #F6B24A;  /* cor do dog */
+  --brand-teal: #66D0D7;    /* coração azul */
+  --brand-dark: #2B1B1B;    /* contorno escuro */
+  --text: #1f2937;
+  --border: rgba(0,0,0,.08);
+  --shadow: 0 10px 30px rgba(0,0,0,.10);
+}
+
+body{
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #fafafa;
+  color: var(--text);
+}
+*{ box-sizing: border-box; }

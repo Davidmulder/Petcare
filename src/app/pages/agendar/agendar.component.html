@@ -1,0 +1,92 @@
+<div class="container">
+  <h2>Agendar serviço</h2>
+  <p class="sub">Preencha os dados abaixo para marcar o atendimento.</p>
+
+  <div class="grid">
+    <!-- Form -->
+    <form class="card" [formGroup]="form" (ngSubmit)="agendar()">
+
+      <div class="row">
+        <label>Tipo do pet</label>
+        <select formControlName="tipoPet">
+          <option value="cao">Cão</option>
+          <option value="gato">Gato</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <label>Serviço</label>
+        <select formControlName="servicoId">
+          <option *ngFor="let s of servicosFiltrados" [ngValue]="s.id">
+            {{ s.nome }} — R$ {{ s.preco }}
+          </option>
+        </select>
+        <small class="err" *ngIf="enviado && form.controls.servicoId.invalid">Selecione um serviço.</small>
+      </div>
+
+      <div class="row">
+        <label>Nome do seu pet</label>
+        <input type="text" formControlName="petNome" placeholder="Ex: Thor, Mel, Nina..." />
+        <small class="err" *ngIf="enviado && form.controls.petNome.invalid">Informe o nome do seu pet.</small>
+      </div>
+
+      <div class="row-2">
+        <div class="row">
+          <label>Seu nome ou responsavel</label>
+          <input type="text" formControlName="tutorNome" placeholder="Ex: David" />
+          <small class="err" *ngIf="enviado && form.controls.tutorNome.invalid">Informe seu nome.</small>
+        </div>
+
+        <div class="row">
+          <label>Telefone</label>
+          <input type="text" formControlName="telefone" placeholder="(48) 9xxxx-xxxx" />
+          <small class="err" *ngIf="enviado && form.controls.telefone.invalid">Informe um telefone válido.</small>
+        </div>
+      </div>
+
+      <div class="row-2">
+        <div class="row">
+          <label>Data para agenda</label>
+          <input type="date" formControlName="data" />
+          <small class="err" *ngIf="enviado && form.controls.data.invalid">Selecione uma data.</small>
+        </div>
+
+        <div class="row">
+          <label>Horário</label>
+          <input type="time" formControlName="hora" />
+          <small class="err" *ngIf="enviado && form.controls.hora.invalid">Selecione um horário.</small>
+        </div>
+      </div>
+
+      <div class="row">
+        <label>Observações (cuidados especiais do pet)</label>
+        <textarea rows="3" formControlName="observacoes" placeholder="Ex: Pet com alergia, muito agitado..."></textarea>
+      </div>
+
+      <button class="btn" type="submit">Confirmar agendamento</button>
+    </form>
+
+    <!-- Resumo -->
+    <aside class="card resumo" *ngIf="servicoSelecionado as s">
+      <h3>Resumo</h3>
+
+      <img class="img" [src]="s.imagem" [alt]="s.nome" />
+
+      <div class="line">
+        <strong>{{ s.nome }}</strong>
+        <span class="tag">{{ s.categoria }}</span>
+      </div>
+
+      <p class="desc">{{ s.descricao }}</p>
+
+      <div class="info">
+        <span>⏱ {{ s.duracaoMin }} min</span>
+        <span>💰 R$ {{ s.preco }},00</span>
+      </div>
+
+      <div class="hint">
+        <span>✅ Você poderá ver e cancelar em “Minhas consultas”.</span>
+      </div>
+    </aside>
+  </div>
+</div>

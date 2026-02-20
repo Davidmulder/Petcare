@@ -1,0 +1,23 @@
+<header class="header">
+  <div class="container header-inner">
+
+    <a class="brand" routerLink="/servicos" aria-label="Ir para Serviços">
+      <img class="brand-logo" src="assets/imagens/logo.png" alt="Logo PetCare" />
+      <div class="brand-text">
+        <strong>PetCare</strong>
+        <span>Agendamentos</span>
+      </div>
+    </a>
+
+    <button class="menu-btn" type="button" (click)="toggleMenu()" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" [class.open]="menuOpen">
+      <a routerLink="/servicos" routerLinkActive="active" (click)="closeMenu()">Serviços</a>
+      <a routerLink="/agendar" routerLinkActive="active" (click)="closeMenu()">Agendar</a>
+      <a routerLink="/consultas" routerLinkActive="active" (click)="closeMenu()">Minhas consultas</a>
+    </nav>
+
+  </div>
+</header>

@@ -1,0 +1,4 @@
+.app-main{
+  min-height: calc(100vh - 72px - 220px); /* header ~72px + footer ~220px */
+  padding: 16px 0;
+}

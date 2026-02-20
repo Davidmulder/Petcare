@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nome": "Banho Completo",
+    "tipoPet": ["cao", "gato"],
+    "categoria": "higiene",
+    "descricao": "Banho com shampoo neutro, secagem e perfume.",
+    "preco": 60,
+    "duracaoMin": 60,
+    "imagem": "assets/imagens/banho.jpg"
+  },
+  {
+    "id": 2,
+    "nome": "Tosa Higiênica",
+    "tipoPet": ["cao"],
+    "categoria": "estetica",
+    "descricao": "Tosa nas áreas íntimas, patas e barriga.",
+    "preco": 45,
+    "duracaoMin": 40,
+    "imagem": "assets/imagens/tosa.jpg"
+  },
+  {
+    "id": 3,
+    "nome": "Corte de Unhas",
+    "tipoPet": ["cao", "gato"],
+    "categoria": "higiene",
+    "descricao": "Corte seguro com acabamento e lixa.",
+    "preco": 25,
+    "duracaoMin": 15,
+    "imagem": "assets/imagens/cortaunha.jpg"
+  },
+  {
+    "id": 4,
+    "nome": "Limpeza de Ouvido",
+    "tipoPet": ["cao", "gato"],
+    "categoria": "higiene",
+    "descricao": "Limpeza externa com produto específico.",
+    "preco": 20,
+    "duracaoMin": 15,
+    "imagem": "assets/imagens/orelha.jpg"
+  },
+  {
+    "id": 5,
+    "nome": "Consulta Veterinária",
+    "tipoPet": ["cao", "gato"],
+    "categoria": "saude",
+    "descricao": "Avaliação clínica e orientações gerais.",
+    "preco": 120,
+    "duracaoMin": 30,
+    "imagem": "assets/imagens/medica.png"
+  },
+  {
+    "id": 6,
+    "nome": "Vacinação (dose)",
+    "tipoPet": ["cao", "gato"],
+    "categoria": "saude",
+    "descricao": "Aplicação de dose conforme orientação.",
+    "preco": 90,
+    "duracaoMin": 20,
+    "imagem": "assets/imagens/vacinas.jpg"
+  }
+]

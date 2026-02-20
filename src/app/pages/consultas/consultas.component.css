@@ -1,0 +1,117 @@
+.container{ max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+.sub{ opacity: .75; margin-top: 6px; }
+
+.top{
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.filtro{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 180px;
+}
+
+select{
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(0,0,0,.12);
+}
+
+.grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+}
+
+.card{
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 8px 22px rgba(0,0,0,.06);
+}
+
+.card-top{
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.titulo{ color: var(--brand-dark); }
+
+.linha{ margin-top: 8px; display: flex; gap: 8px; flex-wrap: wrap; }
+
+.chip{
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(0,0,0,.10);
+  background: rgba(0,0,0,.03);
+}
+
+.status{
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(0,0,0,.10);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+
+.status.s1{ background: rgba(246, 178, 74, .25); border-color: rgba(246, 178, 74, .5); }
+.status.s2{ background: rgba(102, 208, 215, .25); border-color: rgba(102, 208, 215, .5); }
+.status.s3{ background: rgba(0,0,0,.06); border-color: rgba(0,0,0,.12); opacity: .75; }
+
+.infos{ margin-top: 12px; display: grid; gap: 6px; }
+.k{ font-weight: 700; opacity: .8; }
+
+.obs{
+  margin-top: 10px;
+  opacity: .85;
+  background: rgba(102, 208, 215, .15);
+  border: 1px solid rgba(102, 208, 215, .25);
+  padding: 10px 12px;
+  border-radius: 14px;
+}
+
+.acoes{ margin-top: 12px; display: flex; justify-content: flex-end; }
+
+.btn-cancelar{
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(0,0,0,.14);
+  background: #fff;
+  cursor: pointer;
+}
+.btn-cancelar:hover{ border-color: rgba(0,0,0,.25); }
+
+.empty{
+  margin-top: 20px;
+  background: #fff;
+  border: 1px dashed rgba(0,0,0,.18);
+  border-radius: 18px;
+  padding: 24px;
+  text-align: center;
+}
+.empty .emoji{ font-size: 40px; }
+.empty .btn{
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--brand-teal);
+  color: #07363a;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 768px){
+  .top{ flex-direction: column; align-items: stretch; }
+  .filtro{ min-width: auto; }
+}
